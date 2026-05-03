@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Lab Task 2</title>
+    <style>
+        /* Smooth, animated dark gradient background with a vibrant crimson/purple theme */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #da22ff, #ff416c);
+            background-size: 400% 400%;
+            animation: gradientBG 12s ease infinite;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+        }
+
+        /* Animation keyframes for the background */
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Glassmorphism card effect */
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 3rem 4rem;
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+            transform: translateY(0);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Hover effect to make it pop */
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px 0 rgba(0, 0, 0, 0.6);
+        }
+
+        /* Styling for your name */
+        h1 {
+            margin: 0 0 15px 0;
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #ffffff, #ffdde1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        /* Styling for the subtitle */
+        p {
+            margin: 0;
+            font-size: 1.4rem;
+            letter-spacing: 1.5px;
+            font-weight: 300;
+            color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Hi, My name is Abdullah Rana</h1>
+        <p>This is Docker Lab Task 2</p>
+    </div>
+</body>
+</html>
